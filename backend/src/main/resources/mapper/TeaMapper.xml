@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="cn.shixu.mapper.TeaMapper">
+    <!-- 登录只取凭据，不载入个人手记。 -->
+    <select id="find" resultType="cn.shixu.model.Account">
+        SELECT id, name, password_hash AS passwordHash FROM tea_account WHERE name = #{name}
+    </select>
+    <insert id="insert">
+        INSERT INTO tea_account (id, name, password_hash) VALUES (#{id}, #{name}, #{passwordHash})
+    </insert>
+    <!-- 读写操作的编号仅由服务端从已验证的 JWT 取出。 -->
+    <select id="readDiary" resultType="java.lang.String">
+        SELECT diary FROM tea_account WHERE id = #{id}
+    </select>
+    <update id="writeDiary">
+        UPDATE tea_account SET diary = #{json} WHERE id = #{id}
+    </update>
+    <!-- 比较完整的原始快照，防止两台设备同时更新时覆盖先保存的记录。 -->
+    <update id="replaceDiary">
+        UPDATE tea_account SET diary = #{json}
+        WHERE id = #{id} AND diary &lt;=> CAST(#{previous,jdbcType=VARCHAR} AS JSON)
+    </update>
+</mapper>

@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: shixu
+  config:
+    # 在 backend 或项目根目录启动时读取本机专用配置。未配置的环境仍默认使用 demo。
+    import:
+      - optional:file:./.local/shixu-mysql.properties
+      - optional:file:./backend/.local/shixu-mysql.properties
+      - optional:file:./.local/shixu-ai.properties
+      - optional:file:./backend/.local/shixu-ai.properties
+  profiles:
+    default: demo
+  sql:
+    init:
+      mode: never
+server:
+  address: 127.0.0.1
+  port: 9024
+  error:
+    include-message: never

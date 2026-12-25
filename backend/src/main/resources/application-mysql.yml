@@ -1,0 +1,8 @@
+# 显式启用 mysql 时读取独立数据库配置，不执行建库和建表脚本。
+spring:
+  datasource:
+    url: ${SHIXU_JDBC_URL}
+    username: ${SHIXU_DB_USER}
+    password: ${SHIXU_DB_PASSWORD}
+mybatis-plus:
+  mapper-locations: classpath:/mapper/*.xml

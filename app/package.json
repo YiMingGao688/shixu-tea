@@ -1,0 +1,35 @@
+{
+  "name": "shixu-24",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev:h5": "uni -p h5",
+    "build:h5": "uni build -p h5",
+    "dev:app": "uni -p app",
+    "build:app": "uni build -p app",
+    "typecheck": "vue-tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "@dcloudio/uni-app": "3.0.0-4070620250821001",
+    "@dcloudio/uni-app-plus": "3.0.0-4070620250821001",
+    "@dcloudio/uni-components": "3.0.0-4070620250821001",
+    "@dcloudio/uni-h5": "3.0.0-4070620250821001",
+    "lunar-typescript": "1.8.8",
+    "pinia": "2.1.7",
+    "three": "0.180.0",
+    "vue": "3.4.21",
+    "vue-router": "4.3.0"
+  },
+  "devDependencies": {
+    "@dcloudio/types": "3.4.15",
+    "@dcloudio/vite-plugin-uni": "3.0.0-4070620250821001",
+    "@types/node": "22.15.30",
+    "@vue/runtime-core": "3.4.21",
+    "sass": "1.77.8",
+    "tsx": "4.20.3",
+    "typescript": "5.5.4",
+    "vite": "5.4.21",
+    "vue-tsc": "2.1.10"
+  }
+}

@@ -1,0 +1,13 @@
+app/node_modules/
+app/dist/
+app/unpackage/
+app/.hbuilderx/
+app/.env*.local
+app/.vite/
+.idea/
+*.iml
+*.log
+backend/target/
+backend/.local/
+backend/src/main/resources/application-local.yml
+.tools/

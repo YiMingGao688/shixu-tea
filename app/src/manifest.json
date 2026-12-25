@@ -1,0 +1,20 @@
+{
+  "name": "时序茶事",
+  "appid": "",
+  "description": "顺时品茶，四季闻香",
+  "versionName": "0.1.0",
+  "versionCode": "10",
+  "transformPx": false,
+  "vueVersion": "3",
+  "app-plus": {
+    "usingComponents": true,
+    "compilerVersion": 3,
+    "nvueStyleCompiler": "uni-app",
+    "splashscreen": {"alwaysShowBeforeRender": true, "waiting": true, "autoclose": true, "delay": 0},
+    "distribute": {
+      "android": {"permissions": ["<uses-permission android:name=\"android.permission.INTERNET\"/>"]}
+    }
+  },
+  "h5": {"title":"时序茶事","router":{"mode":"hash"}},
+  "uniStatistics": {"enable":false}
+}
