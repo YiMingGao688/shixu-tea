@@ -2,6 +2,14 @@
 
 二十四节气茶饮与香氛 App 第一版。游客可以浏览节气和试配茶香。登录后可保存配方、收藏、打卡、笔记和偏好。
 
+<p align="center">
+  <a href="docs/preview/home.png"><img src="docs/preview/home.png" alt="时序茶事首页" width="180"></a>
+  <a href="docs/preview/seasons.png"><img src="docs/preview/seasons.png" alt="四季节气图鉴" width="180"></a>
+  <a href="docs/preview/brew.png"><img src="docs/preview/brew.png" alt="茶底与空间香氛调配" width="180"></a>
+  <a href="docs/preview/pour.png"><img src="docs/preview/pour.png" alt="交互注茶" width="180"></a>
+</p>
+<p align="center">首页 · 节气图鉴 · 调配茶香 · 注茶互动</p>
+
 ## 本地体验
 
 HBuilderX 打开 `app` 目录，IntelliJ IDEA 以 Maven 工程打开 `backend/pom.xml`。本机验证使用 Node.js 24、JDK 21、Maven 3.9 和 uni-app 编译器 4.76。以下 PowerShell 命令从项目根目录开始。
